@@ -54,7 +54,7 @@ Product positioning, accepted behavior, permission usage, local processing, help
 - an approved privacy policy matching the installer's permissions, network requests, third-party processing, and logging behavior;
 - final filename, version, size, SHA-256 checksum, and verification instructions.
 
-Visit the [product site](https://pointrans.cuostudio.com/en/) for the interactive demo. Downloads are not available yet.
+Visit the [product site](https://crux.cuostudio.com/en/) for the interactive demo. Downloads are not available yet.
 
 ## Permissions and data
 

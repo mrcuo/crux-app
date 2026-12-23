@@ -20,7 +20,7 @@
 
 不是。满足公开发布条件后，可以先由本仓库的 GitHub Releases 提供安装包、SHA-256 和验证说明。官网或 CDN 以后上线时，同版本文件必须与 GitHub Release 字节一致。
 
-[产品官网](https://pointrans.cuostudio.com/zh/) 提供双语介绍和使用演示。公开下载尚未开放。
+[产品官网](https://crux.cuostudio.com/zh/) 提供双语介绍和使用演示。公开下载尚未开放。
 
 ## 支持哪些语言？
 
