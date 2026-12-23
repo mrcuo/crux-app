@@ -11,7 +11,7 @@
 正式 Release 会同时列出文件名和 SHA-256。下载后在“终端”中运行：
 
 ```bash
-shasum -a 256 "/path/to/Pointrans-X.Y.Z.dmg"
+shasum -a 256 "/path/to/crux-X.Y.Z.dmg"
 ```
 
 输出必须与对应 Release 中的值逐字一致。不要使用其他版本页面的校验值。
@@ -21,8 +21,8 @@ shasum -a 256 "/path/to/Pointrans-X.Y.Z.dmg"
 把应用拖入“应用程序”后，可以运行：
 
 ```bash
-codesign --verify --deep --strict --verbose=2 "/Applications/Pointrans.app"
-spctl --assess --type execute --verbose=2 "/Applications/Pointrans.app"
+codesign --verify --deep --strict --verbose=2 "/Applications/所指.app"
+spctl --assess --type execute --verbose=2 "/Applications/所指.app"
 ```
 
 正式版本应通过签名和 Gatekeeper 验证。若验证失败，请停止使用并通过官方支持入口报告，不要尝试移除 quarantine、关闭 Gatekeeper 或降低系统安全设置。

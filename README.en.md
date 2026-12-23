@@ -1,12 +1,14 @@
-# Pointrans “Guangbiao Fanyi”
+# crux
+
+![所指 crux](assets/crux.png)
 
 Place the pointer on an English target and hold Option: see a local Simplified Chinese dictionary result for an ordinary word, or click AI for a source-line-aware Chinese explanation of code, paths, variables, and abbreviations.
 
 > **Product preview — no public download yet**
 >
-> This page reflects the internally accepted product baseline `0.1.0 (13)`. Product acceptance confirms the current behavior; it does not mean that a public installer has passed signing, notarization, privacy, or production-service review.
+> crux is currently in internal testing. No installer has been released.
 >
-> This is the official public product hub for the Chinese-user edition of Pointrans. It contains product information, release notes, help, and feedback channels, but no product source code. Public visibility does not make the product open source or grant a source-code license.
+> This is the official public product hub for crux. It contains product information, release notes, help, and feedback channels, but no product source code. Public visibility does not make the product open source or grant a source-code license.
 
 ## Current product scope
 
@@ -16,7 +18,7 @@ Local English lookup and on-demand AI explanation are the accepted product's two
 - supports English-to-Simplified-Chinese lookup only, with no Chinese-to-English mode, automatic direction, or sentence translation;
 - uses a bundled read-only ECDICT database with 390,573 valid English–Chinese entries and 58,369 inflection mappings;
 - classifies code, paths, variables, abbreviations, specialist terms, and proper names, while retaining an available dictionary definition;
-- offers “AI help for this context” on classified targets, invoked only after the user clicks it;
+- offers optional AI context on both types of cards, by button or by pressing Shift while holding Option;
 - falls back to on-device OCR of a small area near the pointer when accessible text cannot be read;
 - processes screenshot pixels in memory on the Mac without saving or uploading them.
 
@@ -52,7 +54,7 @@ Product positioning, accepted behavior, permission usage, local processing, help
 - an approved privacy policy matching the installer's permissions, network requests, third-party processing, and logging behavior;
 - final filename, version, size, SHA-256 checksum, and verification instructions.
 
-A website is not required for the first safe download: GitHub Releases can be the initial verified channel once these conditions are met. The planned website address is `pointrans.cuostudio.com`, but it has not been verified as accessible and is not currently a download channel. If a website or CDN is added later, its same-version installer must be byte-for-byte identical to the GitHub Release asset.
+Visit the [product site](https://pointrans.cuostudio.com/en/) for the interactive demo. Downloads are not available yet.
 
 ## Permissions and data
 
@@ -65,7 +67,9 @@ The accepted build requires both permissions below. Without either one, the app 
 
 Screen Recording is required by the current build, but the app does not continuously record the screen. A screenshot is created only after an explicit trigger when accessible-text extraction fails; its pixels are processed in memory, not saved, and not uploaded.
 
-Normal dictionary lookup is entirely local. AI explanation is requested only after the user clicks the AI button. The request contains the target and up to 400 characters from the same source line; it does not contain a screenshot. The current design has no separate AI privacy switch, so avoiding that button prevents an AI request.
+Normal dictionary lookup is entirely local. AI explanation is requested only when you click the AI button or press Shift while holding Option after the card appears. The request contains the target and up to 400 characters from the same source line; it does not contain a screenshot. The current design has no separate AI privacy switch, so avoiding that button prevents an AI request.
+
+If you choose to save a word to Chahu, you can undo the action for five seconds before the word is sent. Local lookup does not require sign-in.
 
 The production AI service is not ready for public distribution. The final privacy policy must disclose the actual provider, processing regions, retention, model-training treatment, and other production behavior before a download is published.
 

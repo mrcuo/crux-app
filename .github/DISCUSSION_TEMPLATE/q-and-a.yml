@@ -15,8 +15,8 @@ body:
   - type: input
     id: environment
     attributes:
-      label: Pointrans 与 macOS 版本
-      placeholder: 例如 Pointrans 1.0.0 / macOS 15.1
+      label: crux 与 macOS 版本
+      placeholder: 例如 crux 1.0.0 / macOS 15.1
   - type: textarea
     id: tried
     attributes:
